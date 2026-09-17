@@ -1,7 +1,7 @@
 # I'm Arjun
 
 ## About Me
-<p align="left">My name is Arjun M Kandhan , I just like to develope crazy stuff</p>
+<p align="left">My name is Arjun M Kandhan , Currently focusing on building AI and ML focused projects .</p>
 
 --- 
 ##  Connect With Me
