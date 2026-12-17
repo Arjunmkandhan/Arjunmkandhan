@@ -1,0 +1,101 @@
+{
+  "username": "Arjunmkandhan",
+  "name": "ARJUN",
+  "fullName": "Arjun M Kandhan",
+  "role": "CSE / Data Science student | AI, ML & software engineering",
+  "location": "India",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/88595355?v=4",
+  "about": [
+    {
+      "message": "Building AI/ML projects and a custom KDE desktop experience",
+      "date": "Now"
+    },
+    {
+      "message": "Exploring Rust, systems programming and competitive coding",
+      "date": "Learning"
+    },
+    {
+      "message": "Developing a music player and desktop tools",
+      "date": "Projects"
+    },
+    {
+      "message": "Studying computer science and data science",
+      "date": "Journey"
+    }
+  ],
+  "stack": [
+    "Python",
+    "C++",
+    "Rust",
+    "Java",
+    "C",
+    "JavaScript",
+    "HTML5",
+    "CSS3",
+    "PostgreSQL",
+    "PyTorch",
+    "Docker",
+    "Git",
+    "Linux",
+    "GitHub",
+    "KDE",
+    "Anaconda"
+  ],
+  "projects": [
+    {
+      "name": "Casandra",
+      "repo": "kde-plasma-6-desktop-shell-casandra",
+      "description": "Modular KDE Plasma desktop shell.",
+      "language": "C++",
+      "tags": [
+        "KDE",
+        "Wayland",
+        "Desktop"
+      ]
+    },
+    {
+      "name": "Dynamic Desktops",
+      "repo": "kde-plasma-6-dynamic-desktops",
+      "description": "Dynamic desktop workflows for KDE Plasma 6.",
+      "language": "JavaScript",
+      "tags": [
+        "KDE",
+        "Linux"
+      ]
+    },
+    {
+      "name": "Music Player",
+      "repo": "music-player-apk",
+      "description": "Android music player with playlists.",
+      "language": "Kotlin",
+      "tags": [
+        "Android",
+        "Music"
+      ]
+    },
+    {
+      "name": "Vision Transformer",
+      "repo": "Image-Classifier-using-Pytorch",
+      "description": "Cat and dog image classification with PyTorch.",
+      "language": "Python",
+      "tags": [
+        "ML",
+        "Vision",
+        "PyTorch"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/Arjunmkandhan",
+      "icon": "GH"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/arjun-m-kandhan-2b732a334/",
+      "icon": "in"
+    }
+  ],
+  "credit": "https://striped-carriage-b4a.notion.site/Github-Readme-437a8b9a2ac6804d831cdb22b9b22556"
+}
